@@ -165,6 +165,7 @@ export default function Home() {
     <IonPage>
       <IonContent className="main-content">
         <div className="content-wrapper">
+          {/* Botón de perfil flotante */}
           <IonButton 
             fill="clear" 
             className="profile-button-floating"
